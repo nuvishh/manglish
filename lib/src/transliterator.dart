@@ -28,6 +28,10 @@ class ManglishTransliterator {
   /// digits (൦–൯); otherwise they pass through unchanged.
   const ManglishTransliterator({this.malayalamDigits = false});
 
+  /// Whether ASCII digits are rendered as Malayalam digits (൦–൯).
+  ///
+  /// When true, `0`–`9` become `൦`–`൯`; when false (the default) they
+  /// pass through unchanged.
   final bool malayalamDigits;
 
   /// Transliterates [input] from Manglish to Malayalam script.

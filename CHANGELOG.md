@@ -1,6 +1,7 @@
 ## 0.1.1
 
 - Shortened the package description to meet pub.dev's 60–180 character guideline (fixes the 10-point "Follow Dart file conventions" deduction; 150/160 → 160/160).
+- Documented the `malayalamDigits` field (8/8 public API elements documented).
 
 ## 0.1.0
 
