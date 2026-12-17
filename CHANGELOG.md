@@ -1,3 +1,7 @@
+## 0.2.0
+
+- Added `numberToWords` (and the `num.toMalayalamWords()` extension): spells numbers out in Malayalam words in the Indian system (ആയിരം, ലക്ഷം, കോടി), e.g. `numberToWords(2026)` → രണ്ടായിരത്തി ഇരുപത്തിയാറ്. Scale groups are space-separated for readability by default; `joined: true` gives the traditional single-word form. Decimals are read digit by digit after ദശാംശം, negatives take a മൈനസ് prefix.
+
 ## 0.1.1
 
 - Shortened the package description to meet pub.dev's 60–180 character guideline (fixes the 10-point "Follow Dart file conventions" deduction; 150/160 → 160/160).

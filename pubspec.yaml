@@ -1,6 +1,6 @@
 name: manglish
-description: Manglish (Malayalam in Latin script) to Malayalam script transliteration. Pure Dart, zero dependencies, Mozhi-style scheme.
-version: 0.1.1
+description: Manglish (Malayalam in Latin script) to Malayalam script transliteration, plus numbers in Malayalam words. Pure Dart, zero dependencies.
+version: 0.2.0
 repository: https://github.com/nuvishh/manglish
 issue_tracker: https://github.com/nuvishh/manglish/issues
 homepage: https://github.com/nuvishh/manglish

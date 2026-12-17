@@ -41,6 +41,18 @@ const t = ManglishTransliterator(malayalamDigits: true);
 t.transliterate('2026'); // ൨൦൨൬
 ```
 
+### Numbers in words
+
+`numberToWords` spells a number out in Malayalam words, following the Indian system (ആയിരം, ലക്ഷം, കോടി). Scale groups are separated with spaces for readability; pass `joined: true` for the traditional single-word form:
+
+```dart
+numberToWords(2026);               // രണ്ടായിരത്തി ഇരുപത്തിയാറ്
+numberToWords(2026, joined: true); // രണ്ടായിരത്തിയിരുപത്തിയാറ്
+numberToWords(150000);             // ഒരു ലക്ഷത്തി അമ്പതിനായിരം
+numberToWords(3.5);                // മൂന്ന് ദശാംശം അഞ്ച്
+2026.toMalayalamWords();           // രണ്ടായിരത്തി ഇരുപത്തിയാറ്
+```
+
 ### What passes through
 
 Spaces, punctuation, digits (unless `malayalamDigits` is set) and text that is already in Malayalam script are left untouched, so you can transliterate whole sentences safely:

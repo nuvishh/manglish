@@ -7,8 +7,10 @@
 ///   final t = ManglishTransliterator();
 ///   print(t.transliterate('namaskaram')); // നമസ്കാരം
 ///   print('kEralam'.toMalayalam()); // കേരളം
+///   print(numberToWords(2026)); // രണ്ടായിരത്തി ഇരുപത്തിയാറ്
 /// }
 /// ```
 library;
 
+export 'src/number_words.dart';
 export 'src/transliterator.dart';
