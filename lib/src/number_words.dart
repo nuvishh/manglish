@@ -248,7 +248,8 @@ List<String> _segments(int n, {required bool joined}) {
   if (rest >= 100) {
     final hundred = rest ~/ 100;
     rest %= 100;
-    segments.add(rest > 0 ? _hundredsStems[hundred - 1] : _hundreds[hundred - 1]);
+    segments
+        .add(rest > 0 ? _hundredsStems[hundred - 1] : _hundreds[hundred - 1]);
   }
   if (rest > 0) {
     segments.add(_twoDigit(rest));
