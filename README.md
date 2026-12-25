@@ -1,6 +1,6 @@
 # manglish
 
-A small, focused, zero-dependency Dart package that transliterates **Manglish** — Malayalam written in Latin letters — into Malayalam script.
+A small, focused, zero-dependency Dart package that transliterates **Manglish** — Malayalam written in Latin letters — into Malayalam script, and back.
 
 ```dart
 import 'package:manglish/manglish.dart';
@@ -9,6 +9,7 @@ void main() {
   print(transliterateManglish('namaskaram')); // നമസ്കാരം
   print(transliterateManglish('enikku oru chaaya venam')); // എനിക്ക് ഒരു ചായ വേണം
   print('njan keralathil aanu'.toMalayalam()); // ഞാൻ കേരളത്തിൽ ആണ്
+  print('കേരളം'.toManglish()); // keralam
 }
 ```
 
@@ -31,6 +32,18 @@ t.transliterate('njan vishnu aanu'); // ഞാൻ വിഷ്ണു ആണ്
 transliterateManglish('sneham'); // സ്നേഹം
 'sneham'.toMalayalam();          // സ്നേഹം
 ```
+
+### Reverse: Malayalam → Manglish
+
+`transliterateToManglish`, `MalayalamToManglishTransliterator` and the `toManglish()` extension convert Malayalam script back to everyday Manglish — lowercase, long `e`/`o` written plain, retroflexes folded onto their dental twins, and a word-final virama read with its dropped `u`. It is meant to be readable, not a reversible encoding:
+
+```dart
+transliterateToManglish('നമസ്കാരം, എനിക്ക് സുഖമാണ്'); // namaskaram, enikku sukhamaanu
+'കേരളം'.toManglish(); // keralam
+'സ്കൂൾ'.toManglish(); // skool
+```
+
+Malayalam digits (൦–൯) become ASCII digits; non-Malayalam text passes through unchanged.
 
 ### Malayalam digits
 
@@ -104,7 +117,7 @@ About sixty genuinely ambiguous everyday words are pinned in a small exceptions 
 
 - This is a **rule-based** transliterator, not a dictionary — it spells words the way they sound. Unusual or English words transliterate phonetically (`english` → ഇംഗ്ലീഷ് works because it is a pinned exception; other English words will be sounded out in Malayalam).
 - A few spellings are genuinely ambiguous in Manglish itself (is `kala` കല or കാല?). The exceptions table covers the common ones; for the rest, use the capital or doubled-letter conventions above (`kaala` → കാല).
-- **Manglish → Malayalam only.** The reverse direction (Malayalam → Manglish) is not included in this version.
+- **Reverse output is readable, not reversible.** Malayalam → Manglish folds distinctions everyday typing does not make (ട/ത, ണ/ന, long ഏ/ഓ), so converting back may not reproduce the original spelling letter for letter.
 
 ## Contributing
 

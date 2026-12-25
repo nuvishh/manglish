@@ -1,5 +1,6 @@
-## 0.2.1
+## 0.3.0
 
+- Added reverse transliteration, Malayalam script → Manglish: `transliterateToManglish()`, `MalayalamToManglishTransliterator`, and the `toManglish()` String extension. Output is everyday lowercase Manglish (`കേരളം` → `keralam`, `എനിക്ക്` → `enikku`, `സ്കൂൾ` → `skool`); Malayalam digits become ASCII digits and non-Malayalam text passes through.
 - Formatting fix in `number_words.dart` (pub.dev static analysis 40/50 → 50/50; 150/160 → 160/160).
 
 ## 0.2.0
